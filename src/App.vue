@@ -2,11 +2,12 @@
   <div class="page-shell">
     <header class="hero">
       <div>
-        <p class="eyebrow">News Dashboard</p>
+        <p class="eyebrow">Signal Hub</p>
         <h1>{{ dashboardMeta.siteTitle }}</h1>
         <p class="hero-text">{{ dashboardMeta.intro }}</p>
       </div>
       <div class="hero-panel">
+        <img class="brand-logo" src="/brand-logo.svg" alt="Signal Hub" />
         <p>更新规则</p>
         <ul>
           <li>{{ dashboardMeta.publishRule }}</li>
@@ -20,7 +21,7 @@
     <section class="summary-panel">
       <div>
         <p class="eyebrow">Overview</p>
-        <h2>今日热榜结构</h2>
+        <h2>今日热榜</h2>
         <p class="panel-text">{{ dashboardSummary.summary }}</p>
       </div>
       <div class="tag-list">
